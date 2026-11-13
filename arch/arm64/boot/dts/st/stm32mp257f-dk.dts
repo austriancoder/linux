@@ -207,6 +207,10 @@
 	};
 };
 
+&gpu {
+	status = "okay";
+};
+
 &gpiob {
 	/* Enable the IMX335 power line */
 	imx335-en-hog {

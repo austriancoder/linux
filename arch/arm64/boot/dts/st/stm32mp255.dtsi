@@ -40,4 +40,16 @@
 		clocks = <&rcc CK_BUS_VENC>;
 		access-controllers = <&rifsc 90>;
 	};
+
+	gpu: gpu@48280000 {
+		compatible = "vivante,gc";
+		reg = <0x48280000 0x800>;
+		interrupts = <GIC_SPI 183 IRQ_TYPE_LEVEL_HIGH>;
+		clocks = <&rcc CK_BUS_GPU>, <&rcc CK_KER_GPU>;
+		clock-names = "bus", "core";
+		resets = <&rcc GPU_R>;
+		access-controllers = <&rifsc 79>;
+		power-domains = <&scmi_devpd 0>;
+		status = "disabled";
+	};
 };

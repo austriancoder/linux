@@ -310,6 +310,7 @@
 			#size-cells = <1>;
 			#access-controller-cells = <1>;
 			ranges;
+			dma-ranges = <0x80000000 0x80000000 0x80000000>;
 
 			timers2: timer@40000000 {
 				compatible = "st,stm32mp25-timers";
